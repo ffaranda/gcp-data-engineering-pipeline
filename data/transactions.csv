@@ -1,0 +1,17 @@
+
+transaction_id,customer_id,product,quantity,unit_price,transaction_date,status,country
+T001,C101,Laptop,1,899.99,2026-12-01,completed,Italy
+T002,C102,Mouse,2,24.99,2026-12-01,completed,Italy
+T003,C103,Keyboard,1,59.90,2026-12-02,completed,Germany
+T004,C104,Monitor,2,179.50,2026-12-02,pending,France
+T005,C105,Headphones,1,89.90,2026-12-03,completed,Spain
+T006,C106,Mouse,3,24.99,2026-12-03,completed,Italy
+T007,C107,Laptop,1,899.99,2026-12-04,cancelled,Germany
+T008,C108,Keyboard,0,59.90,2026-12-04,completed,France
+T009,C109,Monitor,1,179.50,2026-12-05,completed,Spain
+T010,C110,Headphones,2,89.90,2026-12-05,completed,Italy
+T011,C111,Mouse,,24.99,2026-12-06,completed,Germany
+T012,C112,Laptop,1,-899.99,2026-12-06,completed,France
+T013,C113,Keyboard,1,59.90,2026-12-07,pending,Italy
+T014,C114,Monitor,1,179.50,2026-12-07,completed,Spain
+T014,C114,Monitor,1,179.50,2026-12-07,completed,Spain
